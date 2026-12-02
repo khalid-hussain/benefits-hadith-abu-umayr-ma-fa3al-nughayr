@@ -1,0 +1,15 @@
+---
+title: "Benefits from the Ḥadīth “O Abū ʿUmayr, what did the nugayr do?”"
+author: Imam Ibn al-Qāṣ
+lang: en-US
+reference-section-title: Bibliography
+# Leave out `date:` and the build fills in the build time.
+template:
+  edition: draft          # draft | final
+  honorifics: arabic      # arabic | english
+  quran-citation: short   # short | long
+  ayah-numbers: always    # always | ended | never
+  timestamp: false        # true puts the build date and time in file names
+  epub:
+    honorifics: english   # Arabic honorifics currently disturb EPUB line spacing
+---
